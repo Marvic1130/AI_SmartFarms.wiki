@@ -73,4 +73,5 @@ Matter통신을 이용하여 특정 앱이 아닌 여러 IT기업에서 만든 I
 * 양방향 LSTM
 * Socket 통신
 
-![스크린샷 2023-03-22 오후 6 26 31](https://user-images.githubusercontent.com/63188145/226858916-15380609-18f3-4bfc-bc55-ab3e22013007.png)
+
+![스크린샷 2023-03-22 오후 6 30 33](https://user-images.githubusercontent.com/63188145/226860105-46721458-9106-459a-a400-e8fc871579e1.png)
